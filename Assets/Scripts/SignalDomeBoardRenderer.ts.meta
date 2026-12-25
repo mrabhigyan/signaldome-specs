@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/e53384d8-9a50-4393-b819-85a1090ad817>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 60d180ef-f9ec-4d8b-9437-2495b46d9a7e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 60d180ef-f9ec-4d8b-9437-2495b46d9a7e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e5b8c2b9-e685-404b-8a60-07e62beb2692
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e5b8c2b9-e685-404b-8a60-07e62beb2692>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: be834fd0-f1f9-45b3-b3fd-eb2556c27095
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    vertexColorMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - vertexColorMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material vertexColorMaterial {"hint":"Vertex-color material asset from SimpleVertexBaseColor package"}'

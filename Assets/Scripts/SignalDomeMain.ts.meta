@@ -1,0 +1,89 @@
+- !<AssetImportMetadata/28ec0a7f-7d3c-4635-b53e-2511555f4d57>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ab2d2781-837d-487c-926c-bbd11b0d576f
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ab2d2781-837d-487c-926c-bbd11b0d576f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5bf78d1a-0698-4966-86a2-08c0a0414330
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5bf78d1a-0698-4966-86a2-08c0a0414330>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 4b359072-69fd-4d61-9152-e78b136f8e60
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioController: false
+    bedroomBadgeUI: false
+    boardAnchor: false
+    boardRenderer: false
+    coachAutoHideSec: false
+    coachUI: false
+    controlUI: false
+    debugColliders: false
+    livingTvBadgeUI: false
+    meshRelayPuck: false
+    meshRelaySlot: false
+    primaryRouterPuck: false
+    primaryRouterSlot: false
+    txPowerDbm: false
+    workDeskBadgeUI: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - boardAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      primaryRouterSlot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      meshRelaySlot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      boardRenderer: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      primaryRouterPuck: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      meshRelayPuck: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      audioController: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      controlUI: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      coachUI: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      workDeskBadgeUI: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      livingTvBadgeUI: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      bedroomBadgeUI: !<MappingBased.AssignableType_9> 00000000-0000-0000-0000-000000000000
+      txPowerDbm: !<float> -30.000000
+      coachAutoHideSec: !<float> 2.000000
+      debugColliders: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject boardAnchor {"hint":"Authored root anchor of the 3D apartment tabletop board"}'
+    - '// @input SceneObject primaryRouterSlot {"hint":"Authored draggable slot for the Primary Router puck under BoardAnchor"}'
+    - '// @input SceneObject meshRelaySlot {"hint":"Authored draggable slot for the Hallway Mesh Relay puck under BoardAnchor"}'
+    - '// @input AssignableType_1 boardRenderer {"hint":"Procedural 3D MeshBuilder holographic renderer on BoardAnchor"}'
+    - '// @input AssignableType_2 primaryRouterPuck {"hint":"Draggable puck controller on PrimaryRouterSlot"}'
+    - '// @input AssignableType_3 meshRelayPuck {"hint":"Draggable puck controller on MeshRelaySlot"}'
+    - '// @input AssignableType_4 audioController {"hint":"Low-latency spatial SFX controller"}'
+    - '// @input AssignableType_5 controlUI {"hint":"Front tilted Low-Arm Control Strip UIKit component"}'
+    - '// @input AssignableType_6 coachUI {"hint":"Conditional Dead-Zone & Spatial RF Coach Callout UIKit component"}'
+    - '// @input AssignableType_7 workDeskBadgeUI {"hint":"Floating room dBm status badge above Work Desk"}'
+    - '// @input AssignableType_8 livingTvBadgeUI {"hint":"Floating room dBm status badge above Living TV"}'
+    - '// @input AssignableType_9 bedroomBadgeUI {"hint":"Floating room dBm status badge above Bedroom"}'
+    - '// @input float txPowerDbm = -30 {"hint":"Router transmit reference power in dBm at 1 meter"}'
+    - '// @input float coachAutoHideSec = 2 {"hint":"Seconds before a Solved coach banner recedes out of view"}'
+    - '// @input bool debugColliders {"hint":"Render collider wireframes for hit-zone debugging"}'

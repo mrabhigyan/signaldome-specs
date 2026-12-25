@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/a85ca7af-4cde-4a50-ab49-d6b8d55acb8e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 75a4e5bd-8b78-493b-9a49-83a948ca501b
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 75a4e5bd-8b78-493b-9a49-83a948ca501b
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> eaed6f8d-c32a-4afc-b5d3-a4226a9e72ad
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/eaed6f8d-c32a-4afc-b5d3-a4226a9e72ad>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: eada0b7e-fdb4-479f-8ff4-5ecd282a503b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    panelHeightCm: false
+    panelWidthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelWidthCm: !<float> 44.000000
+      panelHeightCm: 10.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float panelWidthCm = 44 {"hint":"Inner width of the tilted front control strip in centimeters"}'
+    - '// @input float panelHeightCm = 10.6 {"hint":"Inner height of the tilted front control strip in centimeters"}'

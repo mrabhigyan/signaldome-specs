@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/0974d1d5-a146-413e-bfd4-67bf22e4d9fd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> eeefae62-0b46-429e-81bc-94cb97dbcb85
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> eeefae62-0b46-429e-81bc-94cb97dbcb85
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 89415f27-ca10-4b91-ad0f-d747f3b1fe63
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/89415f27-ca10-4b91-ad0f-d747f3b1fe63>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 03fc7ef7-f93d-4d98-84fd-8e83c071e765
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    calloutHeightCm: false
+    calloutWidthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - calloutWidthCm: !<float> 38.000000
+      calloutHeightCm: 8.400000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float calloutWidthCm = 38 {"hint":"Callout card width in centimeters"}'
+    - '// @input float calloutHeightCm = 8.4 {"hint":"Callout card height in centimeters"}'

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/a008e11d-baf5-464e-95fa-4dc09ad22b85>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0dfa500c-38ce-4ed8-ab92-aa0bed59ed11
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0dfa500c-38ce-4ed8-ab92-aa0bed59ed11
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0e1ecfac-fe67-489a-95b5-8b050468f33f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0e1ecfac-fe67-489a-95b5-8b050468f33f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 23794373-c25f-4c55-82f4-1f40a9dae31f
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    hitSizeCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - hitSizeCm: 8.600000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float hitSizeCm = 8.6 {"hint":"Collider box width/depth in centimeters for easy hand or ray pinch-grab"}'

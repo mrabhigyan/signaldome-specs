@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/0e3b6c9c-0f6d-441f-b6b0-4cb5db7395cd>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 47cde88b-0b45-4e57-b33a-3be419fa1f12
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 47cde88b-0b45-4e57-b33a-3be419fa1f12
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> c0fad7de-c0e3-47e3-98da-698f48f17779
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/c0fad7de-c0e3-47e3-98da-698f48f17779>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 184208c1-d7a0-4ddb-b408-40330b947dd7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    roomShortName: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - roomShortName: ROOM
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string roomShortName = "ROOM" {"hint":"Short room tag displayed on the floating badge"}'

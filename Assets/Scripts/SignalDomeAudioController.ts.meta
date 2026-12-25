@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/db96533f-7ea5-4386-98db-9a913676352e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2da09cf4-dc04-41b0-ba28-f1549c74374c
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2da09cf4-dc04-41b0-ba28-f1549c74374c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 182e47a8-0cd1-468b-8b6d-df8f948cee64
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/182e47a8-0cd1-468b-8b6d-df8f948cee64>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: baf0ca3a-bbb3-4e61-827f-a2413ba013a1
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    sfxVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - sfxVolume: 0.720000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float sfxVolume = 0.72 {"hint":"Master SFX volume from 0 to 1"}'
